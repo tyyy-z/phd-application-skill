@@ -1,0 +1,8 @@
+# Never commit anyone's personal application data
+/applications/
+phd-profile/
+*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db

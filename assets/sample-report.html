@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhD Program Report — Sample Output</title>
+<style>
+ :root{--ink:#1b2430;--mut:#5c6b7a;--acc:#2b6cb0;--acc2:#e8f0f8;--line:#d9e0e8;--uv:#b45309;--bg:#f7f9fb;}
+ *{box-sizing:border-box} body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);max-width:920px;margin:0 auto;padding:32px 20px 60px;line-height:1.55;background:#fff}
+ .demo{background:#fff3e0;border:1px solid #f0c98a;color:#8a5a00;border-radius:8px;padding:9px 14px;font-size:.85rem;margin-bottom:18px}
+ header.top{border-bottom:3px solid var(--acc);padding-bottom:16px} h1{font-size:1.6rem;margin:0 0 6px} .sub{color:var(--mut);font-size:.92rem}
+ .inputs{background:var(--acc2);border-radius:8px;padding:12px 16px;margin:16px 0;font-size:.92rem} .inputs b{color:var(--acc)}
+ .summary{font-size:.95rem;margin:14px 0 6px} .summary .big{font-weight:700}
+ nav{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:18px 0 30px}
+ nav h3{margin:0 0 8px;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+ nav ol{margin:0;padding-left:22px} nav li{margin:2px 0;font-size:.88rem} nav a{text-decoration:none;color:var(--acc)}
+ .tstars{color:#e0a500;font-size:.8rem} .tnum{color:var(--mut);font-size:.78rem}
+ .card{border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin:18px 0;background:#fff}
+ .chead{display:flex;align-items:flex-start;gap:14px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:12px}
+ .rank{font-size:1.4rem;font-weight:800;color:var(--acc);min-width:44px} .ctitle{flex:1} .ctitle h2{margin:0;font-size:1.18rem}
+ .meta{color:var(--mut);font-size:.86rem;margin-top:3px} .region{display:inline-block;background:var(--acc2);color:var(--acc);border-radius:4px;padding:1px 7px;font-size:.78rem}
+ .score{text-align:right;min-width:96px} .stars{color:#e0a500;font-size:1.05rem;letter-spacing:1px} .num{color:var(--mut);font-size:.78rem;margin-top:2px}
+ .reason{background:#fffdf5;border-left:3px solid #e0a500;padding:7px 12px;font-size:.9rem;margin:0 0 14px}
+ .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} @media(max-width:640px){.grid{grid-template-columns:1fr}}
+ h3{font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;color:var(--acc);margin:2px 0 5px}
+ h4{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);margin:0 0 3px}
+ .card p{margin:0 0 10px;font-size:.93rem}
+ .logi{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;background:var(--bg);border-radius:8px;padding:12px 14px;margin:6px 0 12px}
+ @media(max-width:640px){.logi{grid-template-columns:1fr}} .logi p{font-size:.86rem;margin:0}
+ .links a{color:var(--acc);text-decoration:none} .uv{display:inline-block;background:#fff3e0;color:var(--uv);border:1px solid #f0c98a;border-radius:4px;font-size:.68rem;padding:0 5px;margin-left:4px;vertical-align:middle;text-transform:uppercase}
+ .badges{margin-top:8px} .badge{display:inline-block;background:#fff3e0;color:var(--uv);border:1px solid #f0c98a;border-radius:4px;font-size:.72rem;padding:2px 7px;margin:3px 5px 0 0}
+ .checklist{border:1px solid #f0c98a;background:#fffdf7;border-radius:10px;padding:18px 22px;margin-top:30px} .checklist h2{margin:0 0 8px;font-size:1.1rem;color:var(--uv)}
+</style></head><body>
+<div class="demo">📄 <b>Sample output</b> — fictional applicant &amp; placeholder institutions, for demonstration only. Your real report is populated from your own profile.</div>
+<header class="top"><h1>PhD Program Report — AI-for-Science (Sample)</h1>
+<div class="sub">Prepared for <b>Sample Applicant</b> · generated 2026-07-03 · Fall 2027 intake</div></header>
+<div class="inputs"><b>Direction:</b> AI4Science for a target field &nbsp;|&nbsp; <b>Region:</b> USA + Europe &nbsp;|&nbsp; <b>School range:</b> top-tier, <i>ranked by program/lab fit</i></div>
+<p class="summary"><span class="big">Sample: N groups screened → 3 shown here.</span> Programs are ranked strongest → ok match against the applicant's profile; non-matching programs are dropped rather than padded.</p>
+<nav><h3>Contents — ranked strongest → ok match</h3><ol><li><a href="#p1">#1 Example Institute of Technology</a> <span class="tstars">★★★★★</span> <span class="tnum">9.4</span></li><li><a href="#p2">#2 Sample State University</a> <span class="tstars">★★★★★</span> <span class="tnum">9.1</span></li><li><a href="#p3">#3 Demo University</a> <span class="tstars">★★★★☆</span> <span class="tnum">8.5</span></li></ol></nav>
+
+  <section class="card" id="p1">
+    <div class="chead"><span class="rank">#1</span>
+      <div class="ctitle"><h2>Example Institute of Technology</h2>
+        <div class="meta">Quantum Nanoscience — Quantum-AI group &nbsp;·&nbsp; <span class="region">Europe</span></div></div>
+      <div class="score"><span class="stars">★★★★★</span><div class="num">fit 9.4/10</div></div></div>
+    <p class="reason"><b>Why this rank:</b> Group's core problem is structurally identical to the applicant's imaging/ML experience.</p>
+    <div class="grid"><div><h3>Program</h3><p>A leading hub for a fictional research area. Salaried employee-PhD model fully covering living costs. The Quantum-AI group applies machine learning to automate device tuning and characterization.</p></div><div><h3>Research focus</h3><p><b>Quantum-AI group (Prof. A. Example)</b>: ML-based automation of device control; image-based device characterization; neural-network methods for scientific data.</p></div></div>
+    <div><h3>Fit with your background</h3><p>The applicant's image-analysis pipelines and characterization instinct map almost 1:1 onto this group's automated device-characterization work — the clearest bridge from their prior domain into the target field.</p></div>
+    <div class="logi"><div><h4>Deadline</h4><p>Vacancy-based (rolling)</p></div>
+      <div><h4>Requirements</h4><p>MSc; strong ML + domain background; contact PI</p></div>
+      <div><h4>Funding</h4><p>Fully funded salaried employee-PhD (covers living)</p></div></div>
+    <div class="links"><h4>Links</h4><p><a href="https://example.edu/quantum-ai" target="_blank" rel="noopener">Research group</a> · <a href="https://example.edu/phd" target="_blank" rel="noopener">PhD admissions</a><span class="uv">Unverified</span></p></div>
+  </section>
+  <section class="card" id="p2">
+    <div class="chead"><span class="rank">#2</span>
+      <div class="ctitle"><h2>Sample State University</h2>
+        <div class="meta">ECE PhD — Imaging &amp; Inspection AI &nbsp;·&nbsp; <span class="region">USA</span></div></div>
+      <div class="score"><span class="stars">★★★★★</span><div class="num">fit 9.1/10</div></div></div>
+    <p class="reason"><b>Why this rank:</b> Almost a 1:1 match to the applicant's current professional role, moved into academia.</p>
+    <div class="grid"><div><h3>Program</h3><p>Top-tier ECE department with a strong applied-ML-for-inspection axis and an industry-partnered research center.</p></div><div><h3>Research focus</h3><p><b>Inspection-AI lab (Prof. B. Sample)</b>: data-efficient, uncertainty-aware ML for defect/anomaly detection and reliability; robustness under distribution shift.</p></div></div>
+    <div><h3>Fit with your background</h3><p>The applicant's defect-image models and cross-dataset correlation work map directly onto test/reliability AI. Emphasize uncertainty quantification and robustness — the applicant's stated research values.</p></div>
+    <div class="logi"><div><h4>Deadline</h4><p>~Dec 2026 (Fall 2027) — verify</p></div>
+      <div><h4>Requirements</h4><p>TOEFL waiver policy — verify; identify PI</p></div>
+      <div><h4>Funding</h4><p>Funded PhD (RA/TA) standard</p></div></div>
+    <div class="links"><h4>Links</h4><p><a href="https://sample.edu/inspection-ai" target="_blank" rel="noopener">Lab page</a> · <a href="https://sample.edu/ece/phd" target="_blank" rel="noopener">ECE PhD admissions</a><span class="uv">Unverified</span></p><div class="badges"><span class="badge">deadline unverified</span><span class="badge">TOEFL-waiver: verify</span><span class="badge">specific PI: identify</span></div></div>
+  </section>
+  <section class="card" id="p3">
+    <div class="chead"><span class="rank">#3</span>
+      <div class="ctitle"><h2>Demo University</h2>
+        <div class="meta">Materials Science PhD — Computation &amp; Design &nbsp;·&nbsp; <span class="region">USA</span></div></div>
+      <div class="score"><span class="stars">★★★★☆</span><div class="num">fit 8.5/10</div></div></div>
+    <p class="reason"><b>Why this rank:</b> Flagship AI-for-science lab; strongest topical fit on the science end (admission is a stretch).</p>
+    <div class="grid"><div><h3>Program</h3><p>A global leader in ML for materials. The Learning-Systems group combines physical modeling with machine learning for materials design.</p></div><div><h3>Research focus</h3><p><b>Learning-Systems group (Prof. C. Demo)</b>: ML for materials discovery/design, generative models, ML interatomic potentials.</p></div></div>
+    <div><h3>Fit with your background</h3><p>Directly on the applicant's AI-for-science interest and prior materials-database experience. Honest note: highly selective — a specific, well-argued PI fit is essential.</p></div>
+    <div class="logi"><div><h4>Deadline</h4><p>~Dec 15 2026 — verify</p></div>
+      <div><h4>Requirements</h4><p>Very selective; specific PI fit essential</p></div>
+      <div><h4>Funding</h4><p>Funded PhD standard</p></div></div>
+    <div class="links"><h4>Links</h4><p><a href="https://demo.edu/learning-systems" target="_blank" rel="noopener">Group site</a> · <a href="https://demo.edu/mse" target="_blank" rel="noopener">Department</a></p><div class="badges"><span class="badge">deadline unverified</span></div></div>
+  </section>
+<div class="checklist"><h2>⚑ Verification checklist — confirm before applying/emailing</h2>
+<p style="font-size:.86rem;margin:0">Every item flagged <span class="badge">unverified</span> above (deadlines, TOEFL waivers, specific PIs, links) is collected here so it can be re-checked before contacting anyone.</p></div>
+</body></html>
